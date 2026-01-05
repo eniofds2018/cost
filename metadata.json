@@ -1,0 +1,7 @@
+{
+  "name": "CostMaster Dashboard",
+  "description": "A cost management app UI inspired by the Hapvida mobile application layout, featuring high-fidelity components, quick actions, and financial tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
